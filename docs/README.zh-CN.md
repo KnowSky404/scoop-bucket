@@ -16,6 +16,10 @@ scoop info KnowSky404/flag-emojis-for-windows
 
 如果之前使用 `knowsky` 添加过此 Bucket，请保留该条目并跳过上面的 `bucket add` 命令：已安装的软件包会保留原来的 Bucket 关联，以便后续更新。如果已经移除，可使用 `scoop bucket add knowsky https://github.com/KnowSky404/scoop-bucket` 恢复。命令中的 `KnowSky404/flag-emojis-for-windows` 应改为 `knowsky/flag-emojis-for-windows`。卸载相关软件包后，如需移除 Bucket，请使用 `scoop bucket rm knowsky`。
 
+## Pinora
+
+Pinora 使用 Windows x64 便携包，可按当前用户安装。需要 Windows 10 1903 或更新版本，以及 [Microsoft Edge WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。升级或卸载前，从系统托盘退出 Pinora。升级和普通卸载保留用户设置。从 NSIS 安装包迁移时，请先关闭原渠道的开机启动，并参照 [Windows 渠道切换说明](https://github.com/KnowSky404/Pinora/blob/v0.6.4/docs/distribution.md#windows-渠道切换)。
+
 ## 安装国旗 Emoji 字体
 
 这是修改系统 Segoe UI Emoji 映射的字体，不是普通便携软件。使用**管理员 PowerShell**，先确认并备份原版字体：
