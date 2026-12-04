@@ -23,6 +23,11 @@ If you previously added this bucket as `knowsky`, keep that entry and skip the `
 | Package | Upstream | Mode |
 | --- | --- | --- |
 | [flag-emojis-for-windows](bucket/flag-emojis-for-windows.json) | [Chasmical/flag-emojis-for-windows](https://github.com/Chasmical/flag-emojis-for-windows) | Global (administrator only) |
+| [pinora](bucket/pinora.json) | [KnowSky404/Pinora](https://github.com/KnowSky404/Pinora) | Per-user (Windows x64) |
+
+Pinora requires Windows 10 version 1903 or newer and the [Microsoft Edge WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Quit Pinora from the system tray before upgrading or removing the package. Upgrades and normal removal keep user settings. See [switching Windows installation channels](https://github.com/KnowSky404/Pinora/blob/v0.6.4/docs/distribution.md#windows-渠道切换) if you already use the NSIS installer.
+
+### Flag Emojis for Windows
 
 The font modifies the HKLM Segoe UI Emoji mapping. It must **not** be installed as a normal Scoop per-user package, and it refuses unknown third-party font replacements. See the [Chinese manual](docs/README.zh-CN.md) and [troubleshooting](docs/TROUBLESHOOTING.md) before proceeding.
 
