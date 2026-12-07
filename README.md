@@ -23,9 +23,16 @@ If you previously added this bucket as `knowsky`, keep that entry and skip the `
 | Package | Upstream | Mode |
 | --- | --- | --- |
 | [flag-emojis-for-windows](bucket/flag-emojis-for-windows.json) | [Chasmical/flag-emojis-for-windows](https://github.com/Chasmical/flag-emojis-for-windows) | Global (administrator only) |
+| [klakk](bucket/klakk.json) | [Klakk for Windows](https://tryklakk.com/en/windows/) | Per-user (Windows x64 or ARM64) |
 | [pinora](bucket/pinora.json) | [KnowSky404/Pinora](https://github.com/KnowSky404/Pinora) | Per-user (Windows x64) |
 
 Pinora requires Windows 10 version 1903 or newer and the [Microsoft Edge WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Quit Pinora from the system tray before upgrading or removing the package. Upgrades and normal removal keep user settings. See [switching Windows installation channels](https://github.com/KnowSky404/Pinora/blob/v0.6.4/docs/distribution.md#windows-渠道切换) if you already use the NSIS installer.
+
+### Klakk
+
+Install with `scoop install KnowSky404/klakk` from a normal PowerShell window. If you kept the earlier `knowsky` bucket alias, use `scoop install knowsky/klakk`. The manifest runs the original unsigned installer for compatible Windows 10/11 x64 or ARM64 PCs outside S mode. The trial lasts three days from first launch. Continued use requires a Windows license (US$6.99 once plus applicable tax).
+
+Exit Klakk from the tray before updating or uninstalling with Scoop, and use one installation method at a time. Uninstalling preserves settings and license data in `%LocalAppData%\Klakk`. If a separate installation is detected, follow the message shown by Scoop and use that installation's normal uninstaller before switching.
 
 ### Flag Emojis for Windows
 
