@@ -20,6 +20,12 @@ scoop info KnowSky404/flag-emojis-for-windows
 
 Pinora 使用 Windows x64 便携包，可按当前用户安装。需要 Windows 10 1903 或更新版本，以及 [Microsoft Edge WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。升级或卸载前，从系统托盘退出 Pinora。升级和普通卸载保留用户设置。从 NSIS 安装包迁移时，请先关闭原渠道的开机启动，并参照 [Windows 渠道切换说明](https://github.com/KnowSky404/Pinora/blob/v0.6.4/docs/distribution.md#windows-渠道切换)。
 
+## Klakk
+
+在普通 PowerShell 中运行 `scoop install KnowSky404/klakk`。如果保留了原 `knowsky` Bucket 别名，请改用 `scoop install knowsky/klakk`。此清单调用原厂未签名安装器，适用于兼容的 Windows 10/11 x64 或 ARM64 电脑（非 S 模式）。首次启动起可试用三天，继续使用需购买 Windows 版许可（一次性 US$6.99，另计适用税费）。
+
+通过 Scoop 更新或卸载前，先从系统托盘退出 Klakk。同一时间请只使用一种安装方式。卸载保留 `%LocalAppData%\Klakk` 中的设置和许可资料。如提示检测到另一份安装，请按 Scoop 提示，通过原安装方式正常卸载后再切换。
+
 ## 安装国旗 Emoji 字体
 
 这是修改系统 Segoe UI Emoji 映射的字体，不是普通便携软件。使用**管理员 PowerShell**，先确认并备份原版字体：
